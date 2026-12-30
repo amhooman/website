@@ -1,10 +1,14 @@
 @import url("bootstrap/bootstrap.css");
 body {
-    font-family: roboto;
+    font-family: 'Special Elite', Arial;
     word-spacing: 2px;
     margin-left: 50px !important;
     text-align: center;
     overflow-wrap: break-word;
+      background-color: #111 !important;
+        color: #fff !important;
+
+
 }
 
 footer {
@@ -61,11 +65,11 @@ ul {
 a,
 a:visited,
 a:active {
-    color: #0984e3;
+    color: #fff;
 }
 
 a:hover {
-    color: #74b9ff;
+    color: #fff;
 }
 
 #gameFinder {
